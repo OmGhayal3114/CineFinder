@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineFinder</title>
+    <link rel="stylesheet" href="style.css"></link>
+</head>
+<body>
+    <header >
+        <div class="navbar">
+            <div class="webname">CineFinder</div>
+            <div class="smallDepcription">Track your favorite films.</div>
+            <select class="filter-buttons" onchange="filterLanguage(this.value)">
+                <option value="hi|mr|te|ta|ml">All Indian Mix</option>
+                <option value="hi">Bollywood (Hindi)</option>
+                <option value="mr">Marathi Cinema</option>
+                <option value="te|ta|ml|kn">South Indian (Telugu/Tamil/Malayalam)</option>
+                <option value="en">Hollywood (English)</option>
+            </select>
+            <form class="searchbar">
+                <input type="text" class="searchName" placeholder="Search Any Movies">
+                <button class="submit">Search</button>
+            </form>
+        </div>
+    </header>
+    <section >
+        <h2 id="section-title">Trending Movies</h2>
+        <div id="movies-grid" class="movies-grid">
+            <!-- JavaScript will inject movie cards here -->
+        </div>
+    </section>
+    <div id="movie-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close-btn">&times;</span>
+            <div id="modal-details">
+            </div>
+        </div>
+    </div>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
