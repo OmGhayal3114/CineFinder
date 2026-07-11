@@ -8,23 +8,32 @@ body {
 .navbar {
   display: flex;
   width: 100%;
-  height: 100px;
+  height: 110px;
   background-color: #222831;
   color: #eeeeee;
 }
 .webname {
   font-size: larger;
   position: absolute;
-  top: 30px;
+  top: -10px;
   left: 20px;
+  background-image: url("CineFider-logo.png");
+
+  /* background-repeat: no-repeat; */
+  padding: 0;
+  background-size: contain;
+  background-position: center;
+  width: 180px;
+  height: 140px;
+  background-size: cover;
 }
-.smallDepcription {
+/* .smallDepcription {
   font-size: x-small;
   position: absolute;
   top: 53px;
   left: 18px;
   color: #00adb5;
-}
+} */
 .filter-buttons {
   height: 20px;
   width: 150px;
@@ -49,6 +58,7 @@ body {
   border: 1px;
   border-radius: 5px;
   color: #393e46;
+  height: 20px;
 }
 section {
   padding: 2rem 10%;
